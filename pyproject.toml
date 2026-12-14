@@ -1,0 +1,4 @@
+[project]
+name = "ticaj"
+version = "0.1.0"
+description = "ticaj - plus tag for email addresses and headers, in Python"
